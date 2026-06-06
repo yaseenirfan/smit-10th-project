@@ -1,0 +1,408 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f8fc;
+}
+
+
+/* NAVBAR */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f8fc;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background: #08152f;
+    padding: 18px 70px;
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #5a5cff;
+}
+
+
+.navbar ul {
+    float: right;
+    list-style: none;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn {
+    background: #4c5cff;
+    padding: 10px 15px;
+    border-radius: 4px;
+    border-radius: 20px;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #5a5cff;
+}
+
+.btn:active {
+    background-color: #5a5cff;
+    color: #fff;
+}
+
+.hero {
+    padding: 70px;
+    background: #f8f8ff;
+    overflow: hidden;
+}
+
+.left {
+    width: 50%;
+    float: left;
+}
+
+.left h5 {
+    color: #6a73ff;
+    margin-bottom: 15px;
+}
+
+.left h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.left span {
+    color: #5560ff;
+}
+
+.left p {
+    color: gray;
+    line-height: 28px;
+    margin-bottom: 25px;
+}
+
+.button1 {
+    padding: 12px 25px;
+    background: #5560ff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+.button1:hover {
+    background: white;
+    color: #5560ff;
+    border: 1px solid #5560ff;
+}
+
+.button1:active {
+    background: #5560ff;
+    color: white;
+}
+
+.button2 {
+    padding: 12px 25px;
+    background: white;
+    border: 1px solid #5560ff;
+    color: #5560ff;
+    border-radius: 20px;
+}
+
+.button2:hover {
+    background: #5560ff;
+    color: white;
+}
+
+.button2:active {
+    background: white;
+    border: 1px solid #5560ff;
+    color: #5560ff;
+}
+
+
+.right {
+    width: 40%;
+    float: right;
+}
+
+.right img {
+    width: 50%;
+}
+
+
+
+
+
+.features {
+    padding: 60px;
+    text-align: center;
+}
+
+.features h5 {
+    color: #5560ff;
+}
+
+.features h2 {
+    margin: 10px 0 40px;
+}
+
+
+.card {
+    width: 22%;
+    background: white;
+    display: inline-block;
+    padding: 30px;
+    margin: 8px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.card p {
+    color: gray;
+    font-size: 14px;
+}
+
+.about {
+    padding: 60px;
+    overflow: hidden;
+    background: white;
+}
+
+.about-img {
+    width: 45%;
+    float: left;
+}
+
+.about-img img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.about-text {
+    width: 45%;
+    float: right;
+    margin-top: 30px;
+}
+
+.about-text h5 {
+    color: #5560ff;
+}
+
+.about-text h2 {
+    margin: 10px 0;
+    font-size: 35px;
+}
+
+.about-text p {
+    line-height: 28px;
+    color: gray;
+}
+
+.learn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #5560ff;
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+.learn:hover {
+    background: #fff;
+    color: #5560ff;
+    border: 1px solid #5560ff;
+}
+
+.learn:active {
+    background: #5560ff;
+    color: white;
+}
+/* =========================
+   TABLET (768px - 1024px)
+========================= */
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .hero {
+        padding: 50px 30px;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        float: none;
+        text-align: center;
+    }
+
+    .left h1 {
+        font-size: 40px;
+    }
+
+    .right img {
+        width: 70%;
+        margin-top: 30px;
+    }
+
+    .card {
+        width: 45%;
+        margin: 10px;
+    }
+
+    .about-img,
+    .about-text {
+        width: 100%;
+        float: none;
+    }
+
+    .about-text {
+        margin-top: 30px;
+        text-align: center;
+    }
+}
+
+
+/* =========================
+   Samsung S24/S25/S26/S27 Ultra
+   Google Pixel 8 Pro
+   iPhone 17 Pro Max
+   (Mobile Devices)
+========================= */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    .logo {
+        float: none;
+        margin-bottom: 15px;
+    }
+
+    .navbar ul {
+        float: none;
+    }
+
+    .navbar ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+        float: none;
+    }
+
+    .left h1 {
+        font-size: 32px;
+    }
+
+    .left p {
+        font-size: 15px;
+    }
+
+    .button1,
+    .button2 {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .right img {
+        width: 90%;
+        margin-top: 25px;
+    }
+
+    .features {
+        padding: 40px 20px;
+    }
+
+    .card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .about {
+        padding: 40px 20px;
+    }
+
+    .about-img,
+    .about-text {
+        width: 100%;
+        float: none;
+    }
+
+    .about-text {
+        margin-top: 25px;
+        text-align: center;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* =========================
+   Small Phones
+========================= */
+@media screen and (max-width: 480px) {
+
+    .left h1 {
+        font-size: 26px;
+    }
+
+    .about-text h2 {
+        font-size: 24px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar ul li a {
+        font-size: 13px;
+    }
+}
